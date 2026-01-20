@@ -1,0 +1,51 @@
+# Semantic Segmentation Hackathon Configuration
+
+# Dataset Configuration
+dataset:
+  name: "custom_dataset"
+  num_classes: 10  # Adjust based on your dataset
+  image_size: [512, 512]
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+
+# Model Configuration
+model:
+  architecture: "unet"  # Options: unet, deeplabv3, fcn, pspnet
+  encoder: "resnet34"  # Pretrained encoder
+  pretrained: true
+  activation: "sigmoid"
+
+# Training Configuration
+training:
+  batch_size: 8
+  epochs: 100
+  learning_rate: 0.001
+  optimizer: "adam"
+  scheduler: "cosine"
+  early_stopping_patience: 15
+  
+# Data Augmentation
+augmentation:
+  horizontal_flip: 0.5
+  vertical_flip: 0.2
+  rotation: 15
+  brightness: 0.2
+  contrast: 0.2
+  
+# Evaluation Metrics
+metrics:
+  - "iou"
+  - "dice"
+  - "accuracy"
+  - "precision"
+  - "recall"
+
+# Paths
+paths:
+  data_dir: "data"
+  model_dir: "models"
+  results_dir: "results"
+  
+# Hardware
+device: "cuda"  # or "cpu"
