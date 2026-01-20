@@ -19,7 +19,7 @@ This project implements an Attention U-Net model for semantic segmentation of of
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/piyush080205/dual-hackathon-ml-model.git
+git clone https://github.com/piyush080205/sematic-segmentation.git
 cd dual-hackathon-ml-model
 
 # Create and activate virtual environment (optional but recommended)
